@@ -47,3 +47,20 @@ document.getElementById("rosa").addEventListener("mouseover", function (evento) 
     pintarPorCambio("pink");
 });
 
+
+function colorElegido(color) {
+    document.getElementById("elegido").textContent = color;
+}
+
+document.getElementById("lila").addEventListener("dblclick", function (evento) {
+    colorElegido("lavender");
+});
+
+document.getElementById("verde").addEventListener("dblclick", function (evento) {
+    colorElegido("green");
+});
+
+document.getElementById("rosa").addEventListener("dblclick", function (evento) {
+    colorElegido("pink");
+});
+
