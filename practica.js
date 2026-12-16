@@ -8,7 +8,7 @@ function sumaReserva() {
     if (pulsaciones==5) {
       document.getElementById("estado").textContent="Sesion completa"
       document.getElementById("estado").style.color="Red";
-      cuenta.textContent="0";
+      cuenta.textContent = pulsaciones;
       document.getElementById("pulso").disabled = true;
     }else{
         cuenta.textContent=+pulsaciones;
@@ -21,7 +21,8 @@ function activarSecion(){
     document.getElementById("estado").textContent="Reservas abiertas"
     document.getElementById("estado").style.color="";
     document.getElementById("pulso").disabled = false;
-    pulsaciones = 0
+    pulsaciones = 0;
+    cuenta.textContent = pulsaciones;
 
 }
 
