@@ -28,3 +28,22 @@ function activarSecion(){
 
 document.getElementById("activar").onclick = activarSecion;
 
+// 2. Iluminación de la sala
+
+function pintarPorCambio(color) {
+    const pantalla = document.getElementById("pantalla");
+    pantalla.style.backgroundColor = color;
+}
+
+document.getElementById("lila").addEventListener("mouseover", function (evento) {
+    pintarPorCambio("lavender");
+});
+
+document.getElementById("verde").addEventListener("mouseover", function (evento) {
+    pintarPorCambio("green");
+});
+
+document.getElementById("rosa").addEventListener("mouseover", function (evento) {
+    pintarPorCambio("pink");
+});
+
