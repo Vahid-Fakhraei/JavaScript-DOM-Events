@@ -17,3 +17,13 @@ function sumaReserva() {
 }
 document.getElementById("pulso").onclick = sumaReserva;
 
+function activarSecion(){
+    document.getElementById("estado").textContent="Reservas abiertas"
+    document.getElementById("estado").style.color="";
+    document.getElementById("pulso").disabled = false;
+    pulsaciones = 0
+
+}
+
+document.getElementById("activar").onclick = activarSecion;
+
