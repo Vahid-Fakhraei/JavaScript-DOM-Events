@@ -64,3 +64,9 @@ document.getElementById("rosa").addEventListener("dblclick", function (evento) {
     colorElegido("pink");
 });
 
+document.getElementById("abrir-archivo").addEventListener("click", function (evento) {
+    if (document.getElementById("elegido").textContent === "Pendiente") {
+        alert("Confirmar un color con doble clic");
+        evento.preventDefault();
+    }
+});
